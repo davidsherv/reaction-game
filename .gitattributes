@@ -1,0 +1,4 @@
+*.v linguist-language=Verilog
+*.xdc linguist-documentation
+*.sdc linguist-documentation
+*.tcl linguist-vendored
