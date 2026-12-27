@@ -1,8 +1,7 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company: 
-// Engineer: 
-// 
+// Engineer: David Shervheim
 // Create Date: 04/29/2026 09:08:05 AM
 // Design Name: 
 // Module Name: reactionGame
